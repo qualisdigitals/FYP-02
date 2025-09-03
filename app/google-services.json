@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "175821779730",
+    "firebase_url": "https://webrtc01-26e92-default-rtdb.firebaseio.com",
+    "project_id": "webrtc01-26e92",
+    "storage_bucket": "webrtc01-26e92.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:175821779730:android:e7e729563e34d8ba2139cb",
+        "android_client_info": {
+          "package_name": "com.example.webrtc01"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB-KDyh4q2FLm7lN-_3wbOF6WcDXlcKFH4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
